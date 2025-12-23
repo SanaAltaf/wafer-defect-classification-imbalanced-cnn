@@ -83,9 +83,7 @@ Repo structure (recommended)
 └── data/                            # optional (NOT recommended to upload raw dataset)
 
 
-Tip: Do not upload large datasets to GitHub. Instead, add a download note or keep data local.
-
-Future improvements (portfolio-friendly)
+Future improvements
 
 Focal loss to emphasize hard / minority examples
 
